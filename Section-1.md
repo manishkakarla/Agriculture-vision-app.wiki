@@ -6,22 +6,22 @@ The app can be run like any other Android app.
 
 * Firstly, Download the source code from [github repository](https://github.com/manishkakarla/Agriculture-vision-app) 
 
---1screen shot of github download
+screen shot of github download
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/s1i1.png)
 * the source code can be unzipped and the folder opened in Android Studio. 
 
---2screenshot of unzipping and android studio working
+screenshot of unzipping and android studio working
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i02.jpg)
 * Download  `.ptl` file from the [Drive link](https://drive.google.com/drive/folders/1CpDdT1PtG2Upi4Acc4Ztfhgy3emjtvbC?usp=sharing) and add it to the assests folder in android application
 
 
---3screenshot of android app assests folder
+screenshot of android app assests folder
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i03.jpg)
 
 
 * After opening the app in Android Studio, select a suitable emulator or Android device connected to your local machine, and hit Run.
 
---4screenshot of android app deployed
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/mscg-demo.gif)
 
 ***
 
@@ -29,13 +29,13 @@ The app can be run like any other Android app.
 ## Backend (training)
 The structure of the code is shown below and it can be downloaded and run by following the steps shown below.
 
---5screen shot of the file directory
+screen shot of the file directory
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i05.png)
 
 * first download the code from the [github repository](https://github.com/henrylao/P3-SemanticSegmentation/tree/feature/major-revamp)
 
 
---6screenshot of the code github
+screenshot of the code github
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i06.png)
 
 Several modifications must be made to file paths to ensure our program works on your local machine:
@@ -46,19 +46,16 @@ Several modifications must be made to file paths to ensure our program works on 
 
 *  Run `setup.py` to install all required packages for the program to function. This is a one-time function and does not need to be repeated on subsequent trainings. Alternatively, you can use Anaconda to install all packages manually, with the full list being found in `requirements.txt`.
 
---7screenshot list of packages to be installed
+screenshot list of packages to be installed
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i07.png)
 
 *  Two models are created by the backend. Either one can be trained and created by simply running the corresponding `.py` file. To create a custom model using the pretrained model `Se_ResNext50_32x4d`, just run `train_R50.py` in PyCharm, or use the python command in CLI. To create a custom model using the pretrained model `Se_ResNext101_32x4d`, simply run `train_R101.py` using the same methods.
 
---8screenshot of train_R50,train_R100
+screenshot of train_R50,train_R100
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i08.png)
 
 *  Training using such a large dataset can take a while for those without dedicated machines, so we’ve provided custom trained models in the checkpoints folder that will be auto-created. 
 [Link to the checkpoints](https://drive.google.com/drive/folders/1VMlKCY4NtLPTCBnJ8a0qL_5kwM935woS?usp=sharing)
 
---9screenshots of the checkpoints folder
+screenshots of the checkpoints folder
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S1i09.png)
-
-
-
