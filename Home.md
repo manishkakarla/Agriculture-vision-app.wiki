@@ -160,7 +160,7 @@ screenshot of gpu.py
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S2ib06.png)
 
 ### 7.validate.py:
-Evaluates the predictions of the model given the values provided by a set of ground truth images which supports both train_ files.
+Evaluate the predictions of the model given the values provided by a set of ground truth images that support both train_ files.
 
 screenshot of validate.py
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S2ib07.png)
@@ -178,7 +178,7 @@ screenshot of dataset.py
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S2ib09.png)
 
 ### 10.preprocess.py:
-We define the root of the dataset here as a necessary first step, and define the labels as provided by the dataset. This file provides functions for producing and populating the ground truth folder in both training and validation subdirectories.
+We define the root of the dataset here as a necessary first step and define the labels as provided by the dataset. This file provides functions for producing and populating the ground truth folder in both training and validation subdirectories.
 
 screenshot of preprocess.py
 ![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S2ib10.png)
@@ -207,7 +207,7 @@ screenshot of the application
 
 <a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03h1.png" align="center" height="480" width="300" ></a>
 
-* Running of the the Application
+* Running of the Application
 
 <a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03i01.png" align="center" height="480" width="300" ></a>
 <a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03s01.png" align="right" height="480" width="300" ></a>
@@ -239,15 +239,16 @@ screenshot of the application
 
 # Section 4 (Comments):
 
-*  After training, we had to resolve memory dependencies, there was a lot of hesitation in improving it because we had to layer multiple things together, training issues from the memory. Depth of understanding required to even clean the code, restructuring the code broke it in odd ways. While the project holders claimed they used a computing cluster, colab was not viable thanks to the size of the dataset and computational requirements. Lots of breakages resulted from minor changes, and several packages needed to be updated as well that initially provided some import issues.
+* One of the biggest challenges was the depth of understanding of the codebase to refactor the code such that it was usable. Restructuring the code broke it in odd ways. Furthermore, while the project holders claimed they used a computing cluster, **Google Colab** was not viable due to issues with extracting the dataset resulting in missing data. Lots of breakages resulted from minor changes, and several packages needed to be updated as well that initially created some module import issues.
 
+*  Training required resolution of many resource dependencies from the inherited codebase. The code required usage of **CPU RAM greater than 100GB** for a single model when performing validation. This was due to the persistence of data in hot storage instead of using generators. Although this was a known, issue there was hesitation to modify this particular portion of the codebase due to the tight coupling of modules in the training script. Fortunately, resolution of the memory issues was simple and was a matter of simply allocating more resources to allow for parallel training of **Rx50** and **Rx101** to extend the **126GB** of **CPU RAM** through the usage of the hard-drive -- **300GB** was allocated; however, peak **CPU RAM** usage during parallel training was **~250GB**
 
-*  Training on this model represented a significant time investment due to several factors: the massive size of the dataset and the limited computing capacity we had at our disposal. We initially thought we could train on Colab, but the dataset refused to extract properly (we were pushing the limits of free computing) so we resorted to local efforts to resolve our problems. Another issue was memory: the project implementation loaded the entire dataset into memory, which meant we had to use a lot of RAM to keep the project running. Even with above average machines, we ran into memory access errors and out out-of-bounds issues. While the researchers claimed to have used a 1080Ti to run their model, their memory usage was exceedingly high and unrealistic for non-enterprise/academic-funded work.
+*  Training on this model represented a significant time investment due to several factors: the massive size of the dataset and the limited computing capacity we had at our disposal. We initially thought we could train on Colab, but the dataset refused to extract properly (we were pushing the limits of free computing) so we resorted to local efforts to resolve our problems. Another issue was memory: the project implementation loaded the entire dataset into memory during the validation/checkpointing process of training. To avoid getting bogged down, more resources were allocated to resolve the issue with a full understanding/documentation of the particular issue. Training the models was carried out on **2 NVIDIA 2080 TI GPUs** -- the next generation of GPUs following the researchers' reported 1080 TI. More work can be done to refactor the codebase.
 
-*  Another factor was restructuring the code for readability and modification, which was necessary to get the project running. Several linkages broke with each modification, further slowing our progress as we debugged every corner of the project.
+*  Another factor was restructuring the code for readability and modification, which was necessary to get the project running. Several linkages broke with each modification, further slowing our progress as we debugged every corner of the project. The extreme lack of documentation required reading through the entire code base for a general understanding and stepping through each file with conservative changes to achieve stability.
 
-*  Finally, we ran into issues with our Android app. The Android camera wasn’t designed to provide 4 channel images that our model was expecting from our dataset. The result was that we could serve images to it locally and from a network, but live/camera image processing was out of the question. The result was a nonfunctioning Android app that needs to be fixed in order to proceed.
+*  Finally, we ran into issues with our Android app. Many Android devices similar to ours have RGB image capturing and do not have a **NIR sensor**. Naturally, this lead deployment of the model via REST API calls to an in-house server. Unfortunately, revamping of the **crucial pre-/post-processing** for single image input was not achieved despite deep-diving into the code base with what was understood to be appropriate modifications for inference on the backend. To address the issue of a lack of live-inference, RGB rendered outputs from the model performing inference on an **entire input dataset** was used resulting in an Android app that serves as a **proof-of-concept** BUT **does not perform local nor web-based inference**.
 
-*  In conclusion, the model itself performs exceedingly well through thorough training and testing, but several changes need to be made to our frontend to get the app serviceable and ready for widespread use.
+*  In conclusion, the model itself performs quite well and can be observed when looking at the initial training results. The architecture is robust in describing the structure of a given dataset and extends classical methods of applying graphs for modeling. Several changes still need to be made to our frontend and backend to get the app serviceable and ready for widespread usage.
 
 
