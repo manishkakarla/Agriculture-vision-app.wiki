@@ -39,15 +39,15 @@ Several modifications must be made to file paths to ensure our program works on 
 3.  In `config.py` under `utils -> model`, change `root_path = Path("/home/usr/github/P3-SemanticSegmentation")`  to the root path of the project you’ve extracted/downloaded.
 4.  In both `train_R101.py` and `train_R50.py`, change `checkpoint_path = "/home/hanz/github/P3-SemanticSegmentation/checkpoints/MSCG-Rx101/Agriculture_NIR-RGB_kf-0-0-reproduce/MSCG-Rx101-epoch_10_loss_1.62912_acc_0.75860_acc-cls_0.54120_mean-iu_0.36020_fwavacc_0.61867_f1_0.50060_lr_0.0001175102.pth"` to your appropriate checkpoint folder.
 
-Run setup.py to install all required packages for the program to function. This is a one-time function and does not need to be repeated on subsequent trainings. Alternatively, you can use Anaconda to install all packages manually, with the full list being found in requirements.txt.
+*  Run `setup.py` to install all required packages for the program to function. This is a one-time function and does not need to be repeated on subsequent trainings. Alternatively, you can use Anaconda to install all packages manually, with the full list being found in `requirements.txt`.
 
 --screenshot list of packages to be installed
 
-Two models are created by the backend. Either one can be trained and created by simply running the corresponding .py file. To create a custom model using the pretrained model Se_ResNext50_32x4d, just run train_R50.py in PyCharm, or use the python command in CLI. To create a custom model using the pretrained model Se_ResNext101_32x4d, simply run train_R101.py using the same methods.
+*  Two models are created by the backend. Either one can be trained and created by simply running the corresponding `.py` file. To create a custom model using the pretrained model `Se_ResNext50_32x4d`, just run `train_R50.py` in PyCharm, or use the python command in CLI. To create a custom model using the pretrained model `Se_ResNext101_32x4d`, simply run `train_R101.py` using the same methods.
 
 --screenshot of train_R50,train_R100
 
-Training using such a large dataset can take a while for those without dedicated machines, so we’ve provided custom trained models in the checkpoints folder that will be auto-created.
+*  Training using such a large dataset can take a while for those without dedicated machines, so we’ve provided custom trained models in the checkpoints folder that will be auto-created.
 
 --screenshots of the checkpoints folder
 
