@@ -6,9 +6,9 @@ Group 2:
 * Atiya Kailany
 * Henry Lao
 # Table of contents
-* [Section 1](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-1---execution-instructions)
-* [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-2-code-description)
-* [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-3---testing)
+* [Section 1: Installation](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-1---execution-instructions)
+* [Section 2: Project Files Overview](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-2-code-description)
+* [Section 3: Testing & Development](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-3---testing)
 * [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-4-comments)
 * [PDF Documentation](https://github.com/PradeepG00/P3-SemanticSegmentation/blob/main/p3finaldocumentation.pdf)
 
