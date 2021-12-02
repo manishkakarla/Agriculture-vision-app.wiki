@@ -214,13 +214,16 @@ This is the main training function that validates the model and sets up and upda
 
 *  Before running the model
 
---screenshot  before running the model
+
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/app/src/main/assets/mscg-samples/1E3FJWUF1_3911-3514-4423-4026/input.jpg)
 
 *  After running the model
 
---screenshot after running  the model
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/app/src/main/assets/mscg-samples/1E3FJWUF1_3911-3514-4423-4026/lut_rgb.png)
 
---screenshot after running the model
+
+
+
 
 
 # Section 4 (Comments):
