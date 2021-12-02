@@ -6,20 +6,20 @@ The app can be run like any other Android app.
 
 * Firstly, Download the source code from [github repository](https://github.com/manishkakarla/Agriculture-vision-app) 
 
---screen shot of github download
+--1screen shot of github download
 
 * the source code can be unzipped and the folder opened in Android Studio. 
 
---screenshot of unzipping and android studio working
+--2screenshot of unzipping and android studio working
 * Download  `.ptl` file from the [Drive link](https://drive.google.com/drive/folders/1CpDdT1PtG2Upi4Acc4Ztfhgy3emjtvbC?usp=sharing) and add it to the assests folder in android application
 
 
---screenshot of android app assests folder
+--3screenshot of android app assests folder
 
 
 * After opening the app in Android Studio, select a suitable emulator or Android device connected to your local machine, and hit Run.
 
---screenshot of android app deployed
+--4screenshot of android app deployed
 
 ***
 
@@ -27,12 +27,12 @@ The app can be run like any other Android app.
 ## Backend (training)
 The structure of the code is shown below and it can be downloaded and run by following the steps shown below.
 
---screen shot of the file directory
+--5screen shot of the file directory
 
 * first download the code from the [github repository](https://github.com/henrylao/P3-SemanticSegmentation/tree/feature/major-revamp)
 
 
---screenshot of the code github
+--6screenshot of the code github
 
 Several modifications must be made to file paths to ensure our program works on your local machine:
 1.   In `preprocess.py` under `utils -> data`, change `DATASET_ROOT = '/home/usr/github/mscg-agriculture-dataset/2021/supervised/Agriculture-Vision-2021'` to the current location of your unzipped dataset.
@@ -42,15 +42,16 @@ Several modifications must be made to file paths to ensure our program works on 
 
 *  Run `setup.py` to install all required packages for the program to function. This is a one-time function and does not need to be repeated on subsequent trainings. Alternatively, you can use Anaconda to install all packages manually, with the full list being found in `requirements.txt`.
 
---screenshot list of packages to be installed
+--7screenshot list of packages to be installed
 
 *  Two models are created by the backend. Either one can be trained and created by simply running the corresponding `.py` file. To create a custom model using the pretrained model `Se_ResNext50_32x4d`, just run `train_R50.py` in PyCharm, or use the python command in CLI. To create a custom model using the pretrained model `Se_ResNext101_32x4d`, simply run `train_R101.py` using the same methods.
 
---screenshot of train_R50,train_R100
+--8screenshot of train_R50,train_R100
 
-*  Training using such a large dataset can take a while for those without dedicated machines, so we’ve provided custom trained models in the checkpoints folder that will be auto-created.
+*  Training using such a large dataset can take a while for those without dedicated machines, so we’ve provided custom trained models in the checkpoints folder that will be auto-created. 
+[Link to the checkpoints](https://drive.google.com/drive/folders/1VMlKCY4NtLPTCBnJ8a0qL_5kwM935woS?usp=sharing)
 
---screenshots of the checkpoints folder
+--9screenshots of the checkpoints folder
 
 
 
