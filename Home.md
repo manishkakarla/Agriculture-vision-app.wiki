@@ -9,6 +9,6 @@ Group 2:
 * [Section 1](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-1)
 * [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-2)
 * [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-3)
-* [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Comments)
+* [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-4)
 
 
