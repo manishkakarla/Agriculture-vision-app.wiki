@@ -6,9 +6,15 @@
 
 --screenshot of the application
 
+<a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03h1.png" align="center" height="480" width="300" ></a>
+
 * Running of the the Application
 
---screenshot of the running application
+<a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03i01.png" align="center" height="480" width="300" ></a>
+<a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03s01.png" align="right" height="480" width="300" ></a>
+
+<a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03i02.png" align="center" height="480" width="300" ></a>
+<a href="url"><img src="https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03s02.png" align="right" height="480" width="300" ></a>
 
 ***
 
