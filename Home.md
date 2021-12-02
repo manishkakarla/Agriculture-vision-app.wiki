@@ -6,10 +6,10 @@ Group 2:
 * Atiya Kailany
 * Henry Lao
 # Table of contents
-* [Section 1](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-1)
-* [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-2)
-* [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-3)
-* [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-4)
+* [Section 1](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-1---execution-instructions)
+* [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-2-code-description)
+* [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-3---testing)
+* [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-4-comments)
 
 # Section 1 - Execution Instructions
 
