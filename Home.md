@@ -34,7 +34,7 @@ The app can be run like any other Android app.
 
 * After opening the app in Android Studio, select a suitable emulator or Android device connected to your local machine, and hit Run.
 
---4screenshot of android app deployed
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/mscg-demo.gif)
 
 ***
 
