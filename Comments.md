@@ -1,0 +1,12 @@
+# Section 4 (Comments):
+
+*  After training, we had to resolve memory dependencies, there was a lot of hesitation in improving it because we had to layer multiple things together, training issues from the memory. Depth of understanding required to even clean the code, restructuring the code broke it in odd ways. While the project holders claimed they used a computing cluster, colab was not viable thanks to the size of the dataset and computational requirements. Lots of breakages resulted from minor changes, and several packages needed to be updated as well that initially provided some import issues.
+
+
+*  Training on this model represented a significant time investment due to several factors: the massive size of the dataset and the limited computing capacity we had at our disposal. We initially thought we could train on Colab, but the dataset refused to extract properly (we were pushing the limits of free computing) so we resorted to local efforts to resolve our problems. Another issue was memory: the project implementation loaded the entire dataset into memory, which meant we had to use a lot of RAM to keep the project running. Even with above average machines, we ran into memory access errors and out out-of-bounds issues. While the researchers claimed to have used a 1080Ti to run their model, their memory usage was exceedingly high and unrealistic for non-enterprise/academic-funded work.
+
+*  Another factor was restructuring the code for readability and modification, which was necessary to get the project running. Several linkages broke with each modification, further slowing our progress as we debugged every corner of the project.
+
+*  Finally, we ran into issues with our Android app. The Android camera wasn’t designed to provide 4 channel images that our model was expecting from our dataset. The result was that we could serve images to it locally and from a network, but live/camera image processing was out of the question. The result was a nonfunctioning Android app that needs to be fixed in order to proceed.
+
+*  In conclusion, the model itself performs exceedingly well through thorough training and testing, but several changes need to be made to our frontend to get the app serviceable and ready for widespread use.
