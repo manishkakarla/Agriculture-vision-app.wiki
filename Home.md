@@ -202,11 +202,14 @@ This is the main training function that validates the model and sets up and upda
 
 *  Home page of the Application
 
---screenshot of the application
+
 
 * Running of the the Application
 
---screenshot of the running application
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03i01.png)
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03s01.png)
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03i02.png)
+![](https://github.com/manishkakarla/Agriculture-vision-app/blob/master/imag/S03s02.png)
 
 ***
 
