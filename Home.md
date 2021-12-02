@@ -6,9 +6,9 @@ Group 2:
 * Atiya Kailany
 * Henry Lao
 # Table of contents
-* [Section 1](https://github.com/henrylao/P3-SemanticSegmentation/tree/feature/major-revamp)
-* [Section 2]()
-* [Section 2]()
-* [Comments]()
+* [Section 1](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-1)
+* [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-2)
+* [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Section-3)
+* [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki/Comments)
 
 
