@@ -16,6 +16,7 @@ The app can be run like any other Android app.
 
 --screenshot of android app assests folder
 
+
 * After opening the app in Android Studio, select a suitable emulator or Android device connected to your local machine, and hit Run.
 
 --screenshot of android app deployed
