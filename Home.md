@@ -10,6 +10,7 @@ Group 2:
 * [Section 2](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-2-code-description)
 * [Section 3](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-3---testing)
 * [Comments](https://github.com/manishkakarla/Agriculture-vision-app/wiki#section-4-comments)
+* [PDF Documentation](https://github.com/PradeepG00/P3-SemanticSegmentation/blob/main/p3finaldocumentation.pdf)
 
 # Section 1 - Execution Instructions
 
